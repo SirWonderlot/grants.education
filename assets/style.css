@@ -798,3 +798,6 @@ body.home .page-intro .wrap, body.home .section > .wrap { max-width: calc(var(--
 
 /* Footer: a resource that is not available yet (Learning Access Grant), same look as the links but not clickable */
 .footer-grid li.soon { color: #fff; }
+
+/* A grey panel that ends the page keeps a white gap above the footer on desktop, the same as the side margins; none on phones (Todd 2026-12-18) */
+@media (min-width: 641px) { main > section.process:last-child, main > section.program:last-child { margin-bottom: 30px; } } /* same as the 30px white margins at the sides */
