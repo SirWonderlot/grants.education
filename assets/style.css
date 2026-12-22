@@ -801,3 +801,8 @@ body.home .page-intro .wrap, body.home .section > .wrap { max-width: calc(var(--
 
 /* A grey panel that ends the page keeps a white gap above the footer on desktop, the same as the side margins; none on phones (Todd 2026-12-18) */
 @media (min-width: 641px) { main > section.process:last-child, main > section.program:last-child { margin-bottom: 30px; } } /* same as the 30px white margins at the sides */
+
+/* Phones: every button in the page is full width, like learningbonds.ca (Todd, 2026-12-19). */
+@media (max-width: 640px) {
+  main .btn, .home main .btn.btn-wide { display: flex; width: 100%; min-width: 0; box-sizing: border-box; justify-content: center; align-items: center; text-align: center; white-space: normal; }
+}
